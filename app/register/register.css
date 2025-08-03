@@ -1,0 +1,14 @@
+.switch-link {
+  margin-top: 15px;
+  font-size: 14px;
+  text-align: center;
+}
+
+.switch-link a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.switch-link a:hover {
+  text-decoration: underline;
+}
